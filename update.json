@@ -1,10 +1,10 @@
 {
-  "version": "2.1.3",
-  "asarGzUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.3/app.asar.gz",
-  "asarUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.3/app.asar",
-  "sha256": "da4317a0c7a4b77455778e81d9ef2ceadb2bfe1875b4b6b40fcc323fca494668",
-  "size": 104895539,
-  "compressedSize": 35791136,
-  "publishedAt": "2026-12-04T17:37:52.316Z",
-  "notes": "Melhorias e correções"
+  "version": "2.1.4",
+  "asarGzUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.4/app.asar.gz",
+  "asarUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.4/app.asar",
+  "sha256": "98d5ec5ecfe571b97674f19532c858722bd6ec24a93636185f303d9d6285d8f3",
+  "size": 104910056,
+  "compressedSize": 35796148,
+  "publishedAt": "2026-12-05T02:24:41.704Z",
+  "notes": "Adicionado a função de 100x, uma função que gira quantas vezes voce quiser 100 vezes em jogos que só podem 100"
 }
