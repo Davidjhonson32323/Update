@@ -1,10 +1,10 @@
 {
-  "version": "2.1.4",
-  "asarGzUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.4/app.asar.gz",
-  "asarUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.4/app.asar",
-  "sha256": "98d5ec5ecfe571b97674f19532c858722bd6ec24a93636185f303d9d6285d8f3",
-  "size": 104910056,
-  "compressedSize": 35796148,
-  "publishedAt": "2026-12-05T02:24:41.704Z",
-  "notes": "Adicionado a função de 100x, uma função que gira quantas vezes voce quiser 100 vezes em jogos que só podem 100"
+  "version": "2.1.5",
+  "asarGzUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.5/app.asar.gz",
+  "asarUrl": "https://github.com/Davidjhonson32323/Update/releases/download/v2.1.5/app.asar",
+  "sha256": "e30d092b34bf5fc0dee55d0f750a82735d7ececaf834f622e170946353e5f38c",
+  "size": 104919160,
+  "compressedSize": 35806165,
+  "publishedAt": "2026-12-07T00:08:16.811Z",
+  "notes": "Funcionado os 100 giros da chicken"
 }
